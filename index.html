@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121a15">
+  <title>Gap Check · Even G2</title>
+</head>
+<body>
+  <main>
+    <header><h1>Gap Check</h1><p>Compare two live spot quotes on Even G2.</p></header>
+    <section aria-labelledby="pair">
+      <div class="controls">
+        <button id="previous" aria-label="Previous pair">←</button>
+        <h2 id="pair">BTC / USDT</h2>
+        <button id="next" aria-label="Next pair">→</button>
+      </div>
+      <p id="headline" aria-live="polite">Reading both quotes…</p>
+      <div class="quotes">
+        <div><span>Binance</span><strong id="binance">—</strong><small id="binanceAge">Awaiting quote</small></div>
+        <div><span>Bybit</span><strong id="bybit">—</strong><small id="bybitAge">Awaiting quote</small></div>
+      </div>
+      <button id="refresh">Refresh quotes</button>
+    </section>
+    <p class="footnote">Midpoint of best bid and ask, in USDT. Swipe to change pair or tap to refresh on the glasses.</p>
+  </main>
+  <script type="module" src="/src/main.mjs"></script>
+</body>
+</html>
